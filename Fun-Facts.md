@@ -1,0 +1,3 @@
+- The 1/50 easter egg odds mean you might need to ask 50 questions to see one - good luck!
+- The vibration feature uses the Web Vibration API, supported on most mobile browsers.
+- The design mimics the real Magic 8 Ball’s look, but the floating effect is pure digital magic.
